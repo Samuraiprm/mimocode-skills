@@ -168,9 +168,9 @@ rm -rf temp/
 
 ## Использование
 
-### В Claude Code / Cursor / Codex
+### Codex
 
-Навыки автоматически загружаются из `~/.mimocode/skills/`. Просто опишите задачу:
+Установите нужные навыки по [инструкции для Codex](QUICKSTART.md#codex). Затем вызовите навык по имени, например `$review`.
 
 ```
 Проведи code review этого PR с фокусом на SQL injection

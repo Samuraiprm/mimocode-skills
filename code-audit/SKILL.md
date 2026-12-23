@@ -1,7 +1,8 @@
 ---
 name: code-audit
 description: Security-focused code audit for multiple languages. Static analysis, vulnerability patterns, framework-specific checks.
-origin: adapted from CyberSecurity-Skills
+metadata:
+  origin: adapted from CyberSecurity-Skills
 ---
 
 ## When to Use

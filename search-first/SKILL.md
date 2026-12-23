@@ -1,7 +1,8 @@
 ---
 name: search-first
 description: Research-before-coding workflow. Search for existing solutions before writing custom code.
-origin: adapted from ECC
+metadata:
+  origin: adapted from ECC
 ---
 
 ## When to Use

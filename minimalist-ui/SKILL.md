@@ -1,7 +1,8 @@
 ---
 name: minimalist-ui
 description: Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy shadows. For Notion/Linear-style product UI.
-origin: adapted from Leonxlnx/taste-skill
+metadata:
+  origin: adapted from Leonxlnx/taste-skill
 ---
 
 # Minimalist UI: Premium Utilitarian Minimalism

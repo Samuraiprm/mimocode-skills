@@ -1,7 +1,8 @@
 ---
 name: investigate
-description: Systematic debugging with root cause investigation. Iron Law: no fixes without root cause.
-origin: adapted from gstack
+description: "Systematic debugging with root cause investigation. Iron Law: no fixes without root cause."
+metadata:
+  origin: adapted from gstack
 ---
 
 ## When to Use

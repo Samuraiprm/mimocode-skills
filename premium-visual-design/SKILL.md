@@ -1,7 +1,8 @@
 ---
 name: premium-visual-design
 description: High-end agency-level UI design. Double-bezel architecture, magnetic hover physics, cinematic motion choreography, liquid glass. For premium consumer, SaaS, and creative portfolio interfaces.
-origin: adapted from Leonxlnx/taste-skill
+metadata:
+  origin: adapted from Leonxlnx/taste-skill
 ---
 
 # Premium Visual Design

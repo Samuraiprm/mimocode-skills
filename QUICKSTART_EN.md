@@ -2,13 +2,25 @@
 
 ## Installation
 
-### Option 1: Clone entirely (recommended)
+### Codex
+
+From the repository root, copy the three skills to your Codex skills directory. In Bash:
+
+```bash
+skills_dir="${CODEX_HOME:-$HOME/.codex}/skills"
+mkdir -p "$skills_dir"
+cp -R review investigate verification-loop "$skills_dir/"
+```
+
+### MiMoCode installation options
+
+#### Option 1: Clone entirely (recommended)
 
 ```bash
 git clone https://github.com/Samuraiprm/mimocode-skills.git ~/.mimocode/skills/
 ```
 
-### Option 2: Copy individual skills
+#### Option 2: Copy individual skills
 
 ```bash
 # Frontend design skills
@@ -32,7 +44,7 @@ cp -r pentest ~/.mimocode/skills/
 cp -r iot-* ~/.mimocode/skills/
 ```
 
-### Option 3: Clone into project folder
+#### Option 3: Clone into project folder
 
 ```bash
 cd your-project
@@ -67,13 +79,7 @@ Audit this endpoint for vulnerabilities
 
 ### IoT
 
-```
-Analyze this device firmware using iot-apktool
-```
-
-```
-Scan the network for IoT devices using iot-nmap
-```
+The `iot-*` entries in the catalog are repository folder names. For example, the offline file identification skill in `iot-ffind/` declares its name as `ffind`.
 
 ## Full Skill List
 

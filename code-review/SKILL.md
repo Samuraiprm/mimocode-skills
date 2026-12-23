@@ -1,7 +1,8 @@
 ---
 name: code-review
 description: Pre-landing PR review. Analyzes diff against base branch for SQL safety, race conditions, trust boundary violations, and structural issues.
-origin: adapted from gstack
+metadata:
+  origin: adapted from gstack
 ---
 
 ## When to Use

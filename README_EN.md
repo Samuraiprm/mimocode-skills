@@ -168,9 +168,9 @@ rm -rf temp/
 
 ## Usage
 
-### In Claude Code / Cursor / Codex
+### Codex
 
-Skills are automatically loaded from `~/.mimocode/skills/`. Just describe your task:
+Install the selected skills using the [Codex quick start](QUICKSTART_EN.md#codex). Then invoke a skill by name, for example `$review`.
 
 ```
 Review this PR for SQL injection vulnerabilities

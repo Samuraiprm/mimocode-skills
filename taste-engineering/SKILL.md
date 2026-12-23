@@ -1,7 +1,8 @@
 ---
 name: taste-engineering
 description: Anti-slop frontend skill for landing pages, portfolios, and redesigns. Reads the brief, infers the right design direction, ships interfaces that don't look templated. Strict pre-flight check, anti-AI-tell rules, calibrated design dials, redesign protocol, and canonical code skeletons.
-origin: adapted from Leonxlnx/taste-skill
+metadata:
+  origin: adapted from Leonxlnx/taste-skill
 ---
 
 # Taste Engineering: Anti-Slop Frontend Skill
