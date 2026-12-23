@@ -1,7 +1,8 @@
 ---
 name: incident-response
 description: Incident response procedures — detection, containment, eradication, recovery, lessons learned. NIST SP 800-61 / SANS PICERL aligned.
-origin: adapted from Anthropic-Cybersecurity-Skills + CyberSecurity-Skills
+metadata:
+  origin: adapted from Anthropic-Cybersecurity-Skills + CyberSecurity-Skills
 ---
 
 ## When to Use

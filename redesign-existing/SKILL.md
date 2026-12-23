@@ -1,7 +1,8 @@
 ---
 name: redesign-existing
 description: Upgrades existing websites to premium quality. Full audit workflow covering typography, color, layout, interactivity, content, components, iconography, code quality, strategic omissions, and priority upgrade techniques. Works with any CSS framework.
-origin: adapted from Leonxlnx/taste-skill
+metadata:
+  origin: adapted from Leonxlnx/taste-skill
 ---
 
 # Redesign Existing Projects

@@ -1,7 +1,8 @@
 ---
 name: security-review
 description: Security review checklist for authentication, input handling, API endpoints, secrets, and sensitive features.
-origin: adapted from ECC
+metadata:
+  origin: adapted from ECC
 ---
 
 ## When to Use

@@ -1,7 +1,8 @@
 ---
 name: impeccable
 description: Production-grade frontend design guidance. Covers UX review, visual hierarchy, typography, color, spacing, layout, motion, accessibility, performance, responsive behavior, anti-patterns, and design systems. Use when designing, redesigning, auditing, polishing, or improving any frontend interface.
-origin: adapted from pbakaus/impeccable
+metadata:
+  origin: adapted from pbakaus/impeccable
 ---
 
 # Impeccable: Frontend Design Guidance

@@ -1,7 +1,8 @@
 ---
 name: threat-hunting
 description: Proactive threat hunting — hypothesis-driven investigation, IOC analysis, detection engineering, MITRE ATT&CK mapping.
-origin: adapted from Anthropic-Cybersecurity-Skills
+metadata:
+  origin: adapted from Anthropic-Cybersecurity-Skills
 ---
 
 ## When to Use

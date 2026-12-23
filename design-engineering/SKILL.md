@@ -1,7 +1,8 @@
 ---
 name: design-engineering
 description: UI polish, component design, animation decisions, and invisible details that make software feel great. Covers easing, springs, gestures, performance, accessibility, and the philosophy of taste in interfaces.
-origin: adapted from emilkowalski/skills
+metadata:
+  origin: adapted from emilkowalski/skills
 ---
 
 ## When to Use

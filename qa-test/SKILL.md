@@ -1,7 +1,8 @@
 ---
 name: qa-test
-description: Systematically QA test a web application and fix bugs found. Three tiers: Quick, Standard, Exhaustive.
-origin: adapted from gstack
+description: "Systematically QA test a web application and fix bugs found. Three tiers: Quick, Standard, Exhaustive."
+metadata:
+  origin: adapted from gstack
 ---
 
 ## When to Use

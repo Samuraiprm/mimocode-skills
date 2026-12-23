@@ -1,7 +1,8 @@
 ---
 name: tdd-workflow
 description: Test-driven development workflow. Write tests first, then implement. Enforces 80%+ coverage.
-origin: adapted from ECC
+metadata:
+  origin: adapted from ECC
 ---
 
 ## When to Use

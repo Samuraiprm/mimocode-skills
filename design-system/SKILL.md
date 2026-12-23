@@ -1,7 +1,8 @@
 ---
 name: design-system
 description: Universal UI/UX design principles — hierarchy, spacing, typography, accessibility, interaction laws. Design-system-agnostic foundations for any surface.
-origin: adapted from typeui
+metadata:
+  origin: adapted from typeui
 ---
 
 ## When to Use

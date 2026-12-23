@@ -1,7 +1,8 @@
 ---
 name: animation-vocabulary
 description: Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term. Use when the user describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with.
-origin: adapted from emilkowalski/skills
+metadata:
+  origin: adapted from emilkowalski/skills
 ---
 
 # Animation Vocabulary

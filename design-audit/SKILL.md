@@ -1,7 +1,8 @@
 ---
 name: design-audit
 description: Review and audit UI against design principles. Check hierarchy, spacing, typography, accessibility, and interaction patterns.
-origin: adapted from typeui
+metadata:
+  origin: adapted from typeui
 ---
 
 ## When to Use

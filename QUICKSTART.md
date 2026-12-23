@@ -2,13 +2,25 @@
 
 ## Установка
 
-### Вариант 1: Клонировать целиком (рекомендуется)
+### Codex
+
+Из корня репозитория скопируйте три навыка в каталог навыков Codex. Команды для Bash:
+
+```bash
+skills_dir="${CODEX_HOME:-$HOME/.codex}/skills"
+mkdir -p "$skills_dir"
+cp -R review investigate verification-loop "$skills_dir/"
+```
+
+### Варианты установки для MiMoCode
+
+#### Вариант 1: Клонировать целиком (рекомендуется)
 
 ```bash
 git clone https://github.com/Samuraiprm/mimocode-skills.git ~/.mimocode/skills/
 ```
 
-### Вариант 2: Копировать отдельные навыки
+#### Вариант 2: Копировать отдельные навыки
 
 ```bash
 # Frontend-дизайн навыки
@@ -32,7 +44,7 @@ cp -r pentest ~/.mimocode/skills/
 cp -r iot-* ~/.mimocode/skills/
 ```
 
-### Вариант 3: Клонировать в папку проекта
+#### Вариант 3: Клонировать в папку проекта
 
 ```bash
 cd ваш-проект
@@ -67,13 +79,7 @@ git clone https://github.com/Samuraiprm/mimocode-skills.git .mimocode/
 
 ### IoT
 
-```
-Проведи анализ прошивки этого устройства используя iot-apktool
-```
-
-```
-Сканирую сеть на наличие IoT устройств используя iot-nmap
-```
+В каталоге `iot-*` обозначает имена папок репозитория. Например, у навыка для локального определения типов файлов из папки `iot-ffind/` в заголовке указано имя `ffind`.
 
 ## Список всех навыков
 

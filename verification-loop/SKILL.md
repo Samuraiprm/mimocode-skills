@@ -1,7 +1,8 @@
 ---
 name: verification-loop
 description: Comprehensive verification system. Run after features, before PRs, after refactoring.
-origin: adapted from ECC
+metadata:
+  origin: adapted from ECC
 ---
 
 ## When to Use
@@ -14,19 +15,19 @@ Use this skill when:
 
 ## Verification Phases
 
-Run each phase in order. STOP and fix if any phase fails.
+Choose the command used by the project for each applicable phase. Run it directly and check its exit status before summarizing its output. Mark unavailable checks as skipped. STOP and fix if any phase fails.
 
 ### Phase 1: Build Verification
 
 ```bash
 # Detect and run the build command
-npm run build 2>&1 | tail -20
+npm run build
 # or
-pnpm build 2>&1 | tail -20
+pnpm build
 # or
-cargo build 2>&1 | tail -20
+cargo build
 # or
-go build ./... 2>&1 | tail -20
+go build ./...
 ```
 
 If build fails → STOP and fix before continuing.
@@ -35,13 +36,13 @@ If build fails → STOP and fix before continuing.
 
 ```bash
 # TypeScript
-npx tsc --noEmit 2>&1 | head -30
+npx tsc --noEmit
 
 # Python
-pyright . 2>&1 | head -30
+pyright .
 
 # Rust
-cargo check 2>&1 | head -30
+cargo check
 ```
 
 Report all type errors. Fix critical ones before continuing.
@@ -50,23 +51,23 @@ Report all type errors. Fix critical ones before continuing.
 
 ```bash
 # JavaScript/TypeScript
-npm run lint 2>&1 | head -30
+npm run lint
 
 # Python
-ruff check . 2>&1 | head -30
+ruff check .
 
 # Go
-golangci-lint run 2>&1 | head -30
+golangci-lint run
 ```
 
 ### Phase 4: Test Suite
 
 ```bash
 # Run tests
-npm run test 2>&1 | tail -50
+npm run test
 
 # With coverage
-npm run test -- --coverage 2>&1 | tail -50
+npm run test -- --coverage
 ```
 
 Report:
@@ -79,12 +80,14 @@ Report:
 
 ```bash
 # Check for hardcoded secrets
-rg "sk-" --include="*.ts" --include="*.js" --include="*.py" . 2>/dev/null | head -10
-rg "api_key|password|secret" --include="*.ts" --include="*.js" . 2>/dev/null | head -10
+rg -l "sk-" -g "*.ts" -g "*.js" -g "*.py" .
+rg -l "api_key|password|secret" -g "*.ts" -g "*.js" .
 
 # Check for debug leftovers
-rg "console\.log|print\(" --include="*.ts" --include="*.tsx" src/ 2>/dev/null | head -10
+rg -l "console\.log|print\(" -g "*.ts" -g "*.tsx" .
 ```
+
+For these searches, exit 0 identifies files to inspect, 1 means no matches, and 2 means the search failed. Report locations without copying secret values.
 
 ### Phase 6: Diff Review
 

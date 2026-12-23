@@ -1,7 +1,8 @@
 ---
 name: industrial-brutalist-ui
 description: Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, or editorial sites.
-origin: adapted from Leonxlnx/taste-skill
+metadata:
+  origin: adapted from Leonxlnx/taste-skill
 ---
 
 # Industrial Brutalism & Tactical Telemetry UI
